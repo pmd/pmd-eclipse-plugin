@@ -18,6 +18,7 @@ This is a minor release.
 ### 🐛 Fixed Issues
 
 ### ✨ Merged pull requests
+* [#500](https://github.com/pmd/pmd-eclipse-plugin/pull/500): Support eclipse 2026-12 - [Andreas Dangel](https://github.com/adangel) (@adangel)
 
 ### 📦 Dependency updates
 
