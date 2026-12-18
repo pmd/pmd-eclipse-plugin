@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?pde?>
+<!-- generated with https://github.com/eclipse-cbi/targetplatform-dsl -->
+<target name="2026-12 (4.42)" sequenceNumber="1797606465">
+  <locations>
+    <location includeMode="planner" includeAllPlatforms="false" includeSource="true" includeConfigurePhase="false" type="InstallableUnit">
+      <unit id="org.eclipse.platform.feature.group" version="4.42.0.v20261125-2300"/>
+      <unit id="org.eclipse.jdt.feature.group" version="3.20.800.v20261125-2300"/>
+      <unit id="org.eclipse.wst.xml_core.feature.feature.group" version="3.44.0.v202612020525"/>
+      <unit id="org.eclipse.pde.feature.group" version="3.16.900.v20261125-2300"/>
+      <unit id="org.eclipse.swtbot.eclipse.feature.group" version="4.3.0.202506021445"/>
+      <unit id="org.eclipse.swtbot.feature.group" version="4.3.0.202506021445"/>
+      <unit id="org.eclipse.swtbot.ide.feature.group" version="4.3.0.202506021445"/>
+      <unit id="org.eclipse.swtbot.generator.feature.feature.group" version="4.3.0.202506021445"/>
+      <unit id="org.junit" version="4.13.2.v20240929-1000"/>
+      <unit id="org.junit.source" version="4.13.2.v20240929-1000"/>
+      <repository location="https://download.eclipse.org/releases/2026-12/"/>
+    </location>
+    <location includeMode="planner" includeAllPlatforms="false" includeSource="true" includeConfigurePhase="false" type="InstallableUnit">
+      <unit id="org.apache.commons.commons-io" version="2.22.0"/>
+      <repository location="https://download.eclipse.org/tools/orbit/simrel/orbit-aggregation/2026-12"/>
+    </location>
+  </locations>
+  <targetJRE path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-25"/>
+</target>

@@ -12,10 +12,13 @@ Eclipse Update Site:
 This is a minor release.
 
 ### 🚀 New and noteworthy
+* Support for Eclipse 2026-12 added
+* Support for Eclipse 2025-12 removed
 
 ### 🐛 Fixed Issues
 
 ### ✨ Merged pull requests
+* [#500](https://github.com/pmd/pmd-eclipse-plugin/pull/500): Support eclipse 2026-12 - [Andreas Dangel](https://github.com/adangel) (@adangel)
 
 ### 📦 Dependency updates
 
