@@ -7,7 +7,7 @@ Eclipse Update Site:
 *   Releases: <https://pmd.github.io/pmd-eclipse-plugin-p2-site/>
 *   Snapshots: <https://pmd.github.io/pmd-eclipse-plugin-p2-site/snapshot/>
 
-## ????: 7.31.0.v????
+## 28-December-2026: 7.31.0.v20261228-1020-r
 
 This is a minor release.
 
@@ -16,14 +16,20 @@ This is a minor release.
 * Support for Eclipse 2026-12 added
 * Support for Eclipse 2025-12 removed
 
-### 🐛 Fixed Issues
-
 ### ✨ Merged pull requests
 * [#500](https://github.com/pmd/pmd-eclipse-plugin/pull/500): Support eclipse 2026-12 - [Andreas Dangel](https://github.com/adangel) (@adangel)
 
 ### 📦 Dependency updates
-
-### API Changes
+* [#494](https://github.com/pmd/pmd-eclipse-plugin/pull/494): chore(deps): bump com.github.siom79.japicmp:japicmp-maven-plugin from 0.27.0 to 0.28.0
+* [#495](https://github.com/pmd/pmd-eclipse-plugin/pull/495): chore(deps): bump com.puppycrawl.tools:checkstyle from 14.4.0 to 14.5.0
+* [#496](https://github.com/pmd/pmd-eclipse-plugin/pull/496): chore(deps-dev): bump org.apache.maven.plugins:maven-surefire-plugin from 3.6.1 to 3.7.0
+* [#497](https://github.com/pmd/pmd-eclipse-plugin/pull/497): chore(deps-dev): bump org.apache.maven.plugins:maven-failsafe-plugin from 3.6.1 to 3.7.0
+* [#498](https://github.com/pmd/pmd-eclipse-plugin/pull/498): chore(deps): bump com.sun.xml.bind:jaxb-impl from 4.0.9 to 4.0.10
+* [#499](https://github.com/pmd/pmd-eclipse-plugin/pull/499): chore(deps): bump jakarta.xml.bind:jakarta.xml.bind-api from 4.0.5 to 4.0.6
+* [#501](https://github.com/pmd/pmd-eclipse-plugin/pull/501): chore(deps): bump ch.qos.logback:logback-classic from 1.6.8 to 1.6.10
+* [#502](https://github.com/pmd/pmd-eclipse-plugin/pull/502): chore(deps): bump com.github.siom79.japicmp:japicmp-maven-plugin from 0.28.0 to 1.0.0
+* [#503](https://github.com/pmd/pmd-eclipse-plugin/pull/503): chore(deps): bump actions/create-github-app-token from 3.4.0 to 3.5.0
+* [#504](https://github.com/pmd/pmd-eclipse-plugin/pull/504): Bump PMD from 7.30.0 to 7.31.0
 
 
 ## 27-November-2026: 7.30.0.v20261127-0913-r
@@ -2664,4 +2670,3 @@ a lib subdirectory.
 **Development**
 * Adding a ant build file
 * Adapting .project to be compatible with both Eclipse 2.02 and WSAD v5.
-
