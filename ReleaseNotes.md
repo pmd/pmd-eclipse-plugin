@@ -16,6 +16,7 @@ This is a minor release.
 ### 🐛 Fixed Issues
 
 ### ✨ Merged pull requests
+* [#506](https://github.com/pmd/pmd-eclipse-plugin/pull/506): chore: Remove build warnings about missing jars
 
 ### 📦 Dependency updates
 
